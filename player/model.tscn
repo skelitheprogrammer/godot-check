@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cpwd5d6rh7quf"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_jsxgm"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_bctr2"]
+size = Vector3(1, 0.155, 0.54)
+
+[node name="Model" type="Node3D" unique_id=1222101704]
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1639701808]
+mesh = SubResource("CapsuleMesh_jsxgm")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=135556628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6394956, -0.32476383)
+layers = 524289
+mesh = SubResource("BoxMesh_bctr2")

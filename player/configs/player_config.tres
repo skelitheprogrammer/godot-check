@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PlayerConfig" format=3 uid="uid://06wqqdi3ylvp"]
+
+[ext_resource type="PackedScene" uid="uid://cpwd5d6rh7quf" path="res://player/model.tscn" id="1_41tln"]
+[ext_resource type="Script" uid="uid://nl6m5rvddif1" path="res://player/scripts/player_config.gd" id="2_ckpqh"]
+
+[resource]
+script = ExtResource("2_ckpqh")
+model = ExtResource("1_41tln")
+metadata/_custom_type_script = "uid://nl6m5rvddif1"
