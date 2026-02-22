@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://0wqcpe6dl75m"]
-
-[ext_resource type="Script" uid="uid://xjh87qxb07cn" path="res://spawn_point/spawn_point.gd" id="1_mqw87"]
-
-[node name="PlayerSpawnPoint" type="Marker3D" unique_id=2106267250]
-physics_interpolation_mode = 2
-auto_translate_mode = 2
-script = ExtResource("1_mqw87")

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c2jeietllu8wd"]
+
+[ext_resource type="Script" uid="uid://dp3hpu886x6la" path="res://Code/SpawnPointLayer/Spawnpoint.gd" id="1_8pml6"]
+[ext_resource type="Script" uid="uid://dcuc54xfub2rl" path="res://Code/SpawnPointLayer/PointProvider.gd" id="2_een30"]
+
+[sub_resource type="Resource" id="Resource_een30"]
+script = ExtResource("2_een30")
+metadata/_custom_type_script = "uid://dcuc54xfub2rl"
+
+[node name="Level" type="Node3D" unique_id=1485122644]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1021398252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008765221, 0, 0.0047883987)
+size = Vector3(1000, 0.1, 1000)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1249751957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -4.0699186)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=739376707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9067287, 0.5, -4.0699186)
+size = Vector3(2, 1, 1)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=361332418]
+transform = Transform3D(1, 0, 0, 0, 0.64094067, 0.7675904, 0, -0.7675904, 0.64094067, 0, 4.807192, 0)
+shadow_enabled = true
+
+[node name="Spawnpoint" type="Node3D" parent="." unique_id=1906962667 groups=["player_spawnpoints", "spawn_points"]]
+script = ExtResource("1_8pml6")
+provider = SubResource("Resource_een30")

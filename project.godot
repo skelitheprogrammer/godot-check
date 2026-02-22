@@ -16,10 +16,12 @@ config/features=PackedStringArray("4.6", "Forward Plus")
 
 [autoload]
 
-EventBus="*uid://bqla6vjla7f5o"
-LevelManager="*uid://djkpgttj3nn1f"
-Bootstrapper="*uid://oagqa4sc5ii7"
-PlayerManager="*uid://bj22pfsk16vfp"
+LevelManager="*uid://bl3rtusdnx2aj"
+
+[global_group]
+
+player_spawnpoints=""
+spawnpoints=""
 
 [physics]
 

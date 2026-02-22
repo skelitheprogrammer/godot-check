@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://71usre4kgjk3"]
+
+[ext_resource type="Script" uid="uid://coh5hspq22gcu" path="res://Code/CompositionLayer/bootstrap.gd" id="1_2262g"]
+[ext_resource type="PackedScene" uid="uid://c2jeietllu8wd" path="res://Assets/Levels/level.tscn" id="2_l8qe7"]
+[ext_resource type="Script" uid="uid://msjtt81uve4i" path="res://Code/LevelLayer/FirstLevelSource.gd" id="3_m1504"]
+[ext_resource type="Script" uid="uid://bli8loeeslxi1" path="res://Code/PlayerLayer/PlayerSpawner.gd" id="4_t4uah"]
+[ext_resource type="PackedScene" uid="uid://dwpd78vjno7v0" path="res://Assets/Player/player.tscn" id="5_t83i8"]
+
+[sub_resource type="Resource" id="Resource_ybloh"]
+script = ExtResource("3_m1504")
+level = ExtResource("2_l8qe7")
+metadata/_custom_type_script = "uid://msjtt81uve4i"
+
+[sub_resource type="Environment" id="Environment_ciwf3"]
+
+[sub_resource type="CameraAttributesPhysical" id="CameraAttributesPhysical_linyq"]
+
+[sub_resource type="Compositor" id="Compositor_ybloh"]
+
+[node name="Main" type="Node" unique_id=478688784]
+
+[node name="Bootstrap" type="Node" parent="." unique_id=423999896]
+script = ExtResource("1_2262g")
+level_source = SubResource("Resource_ybloh")
+
+[node name="PlayerSpawner" type="Node" parent="Bootstrap" unique_id=648504843 node_paths=PackedStringArray("world_container")]
+script = ExtResource("4_t4uah")
+player_scene = ExtResource("5_t83i8")
+world_container = NodePath("../WorldContainer")
+metadata/_custom_type_script = "uid://bli8loeeslxi1"
+
+[node name="WorldContainer" type="Node3D" parent="Bootstrap" unique_id=169533492]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Bootstrap/WorldContainer" unique_id=1910137992]
+environment = SubResource("Environment_ciwf3")
+camera_attributes = SubResource("CameraAttributesPhysical_linyq")
+compositor = SubResource("Compositor_ybloh")
